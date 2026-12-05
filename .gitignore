@@ -1,0 +1,22 @@
+# Data and model weights (too large / private)
+data/
+split/
+*.jpg
+*.jpeg
+*.heic
+*.HEIC
+*.zip
+*.pth
+*.pt
+*.npy
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
